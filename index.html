@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<script>
+        document.addEventListener('error', function(event) {
+            console.log('Error loading script:', event.target.src);
+        }, true);
+        // 必须在脚本加载前定义处理函数
+        // 必须加true，捕获阶段
+        // 而不是在冒泡阶段
+</script>
+<script onerror="handleError" src="https://unkgue.global.js"></script>
+
+</script>
+
+<body>
+
+    <script>
+
+
+    </script>
+</body>
+
+</html>
